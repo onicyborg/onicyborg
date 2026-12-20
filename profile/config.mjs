@@ -13,7 +13,7 @@ export default {
   available: true,
   availableLabel: 'OPEN TO WORK',
   email: 'akhmadfauzy40@gmail.com',
-  website: 'https://geats-portfolio.vercel.app',
+  website: 'https://geats.web.id',
   linkedin: 'https://www.linkedin.com/in/geats/',
   highlights: ['NestJS', 'Laravel', 'PostgreSQL', 'Prisma', 'BullMQ'],
 
