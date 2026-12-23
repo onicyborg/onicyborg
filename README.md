@@ -11,4 +11,4 @@
 </picture>
 </details>
 
-<p align="center"><sub>Cards are rebuilt daily by a GitHub Action · last update 2026-12-22</sub></p>
+<p align="center"><sub>Cards are rebuilt daily by a GitHub Action · last update 2026-12-23</sub></p>
