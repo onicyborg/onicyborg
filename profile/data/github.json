@@ -1,15 +1,15 @@
 {
- "fetchedAt": "2026-12-23T03:18:56.447Z",
+ "fetchedAt": "2026-12-24T03:14:18.224Z",
  "login": "onicyborg",
  "createdAt": "2021-03-24T03:27:21Z",
  "followers": 3,
  "pullRequests": 101,
  "mergedPullRequests": 100,
  "issues": 0,
- "publicRepos": 70,
+ "publicRepos": 73,
  "lastYear": {
-  "total": 593,
-  "commits": 457,
+  "total": 614,
+  "commits": 475,
   "pullRequests": 100,
   "reviews": 0,
   "issues": 0,
@@ -1589,7 +1589,11 @@
     ],
     [
      "2026-12-23",
-     0
+     17
+    ],
+    [
+     "2026-12-24",
+     4
     ]
    ]
   ]
@@ -1600,7 +1604,7 @@
   "2023": 4,
   "2024": 186,
   "2025": 168,
-  "2026": 593
+  "2026": 614
  },
  "days": [
   [
@@ -10333,11 +10337,11 @@
   ],
   [
    "2026-12-23",
-   0
+   17
   ],
   [
    "2026-12-24",
-   0
+   4
   ],
   [
    "2026-12-25",
@@ -10370,13 +10374,139 @@
  ],
  "repos": [
   {
+   "name": "scam-tracker-be",
+   "description": null,
+   "url": "https://github.com/onicyborg/scam-tracker-be",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-24T01:56:44Z",
+   "createdAt": "2026-12-10T15:19:52Z",
+   "archived": false,
+   "language": "TypeScript",
+   "languages": [
+    [
+     "TypeScript",
+     279743,
+     "#3178c6"
+    ],
+    [
+     "JavaScript",
+     55710,
+     "#f1e05a"
+    ],
+    [
+     "PLpgSQL",
+     6192,
+     "#336790"
+    ],
+    [
+     "Shell",
+     3454,
+     "#89e051"
+    ],
+    [
+     "Dockerfile",
+     813,
+     "#384d54"
+    ]
+   ]
+  },
+  {
+   "name": "jejak-amanah-mobile",
+   "description": null,
+   "url": "https://github.com/onicyborg/jejak-amanah-mobile",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-23T17:13:51Z",
+   "createdAt": "2026-12-23T12:24:24Z",
+   "archived": false,
+   "language": "Kotlin",
+   "languages": [
+    [
+     "Kotlin",
+     516245,
+     "#A97BFF"
+    ],
+    [
+     "Shell",
+     215,
+     "#89e051"
+    ]
+   ]
+  },
+  {
+   "name": "jejak-amanah-web",
+   "description": null,
+   "url": "https://github.com/onicyborg/jejak-amanah-web",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-23T17:13:49Z",
+   "createdAt": "2026-12-23T12:23:54Z",
+   "archived": false,
+   "language": "TypeScript",
+   "languages": [
+    [
+     "TypeScript",
+     984170,
+     "#3178c6"
+    ],
+    [
+     "CSS",
+     4285,
+     "#663399"
+    ],
+    [
+     "JavaScript",
+     581,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "jejak-amanah-backend",
+   "description": null,
+   "url": "https://github.com/onicyborg/jejak-amanah-backend",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-23T17:13:47Z",
+   "createdAt": "2026-12-23T12:23:14Z",
+   "archived": false,
+   "language": "TypeScript",
+   "languages": [
+    [
+     "TypeScript",
+     639962,
+     "#3178c6"
+    ],
+    [
+     "PLpgSQL",
+     24312,
+     "#336790"
+    ],
+    [
+     "Shell",
+     3730,
+     "#89e051"
+    ],
+    [
+     "JavaScript",
+     1408,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
    "name": "onicyborg",
    "description": null,
    "url": "https://github.com/onicyborg/onicyborg",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-12-22T06:27:24Z",
+   "pushedAt": "2026-12-23T05:45:41Z",
    "createdAt": "2025-01-30T03:08:30Z",
    "archived": false,
    "language": "JavaScript",
@@ -10418,45 +10548,6 @@
     [
      "Dockerfile",
      788,
-     "#384d54"
-    ]
-   ]
-  },
-  {
-   "name": "scam-tracker-be",
-   "description": null,
-   "url": "https://github.com/onicyborg/scam-tracker-be",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-21T15:38:27Z",
-   "createdAt": "2026-12-10T15:19:52Z",
-   "archived": false,
-   "language": "TypeScript",
-   "languages": [
-    [
-     "TypeScript",
-     279743,
-     "#3178c6"
-    ],
-    [
-     "JavaScript",
-     55710,
-     "#f1e05a"
-    ],
-    [
-     "PLpgSQL",
-     6192,
-     "#336790"
-    ],
-    [
-     "Shell",
-     3454,
-     "#89e051"
-    ],
-    [
-     "Dockerfile",
-     813,
      "#384d54"
     ]
    ]
