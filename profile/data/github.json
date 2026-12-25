@@ -1,16 +1,16 @@
 {
- "fetchedAt": "2026-12-24T03:14:18.224Z",
+ "fetchedAt": "2026-12-25T03:03:25.962Z",
  "login": "onicyborg",
  "createdAt": "2021-03-24T03:27:21Z",
  "followers": 3,
- "pullRequests": 101,
- "mergedPullRequests": 100,
+ "pullRequests": 103,
+ "mergedPullRequests": 102,
  "issues": 0,
  "publicRepos": 73,
  "lastYear": {
-  "total": 614,
-  "commits": 475,
-  "pullRequests": 100,
+  "total": 619,
+  "commits": 478,
+  "pullRequests": 102,
   "reviews": 0,
   "issues": 0,
   "weeks": [
@@ -1593,7 +1593,11 @@
     ],
     [
      "2026-12-24",
-     4
+     7
+    ],
+    [
+     "2026-12-25",
+     2
     ]
    ]
   ]
@@ -1604,7 +1608,7 @@
   "2023": 4,
   "2024": 186,
   "2025": 168,
-  "2026": 614
+  "2026": 619
  },
  "days": [
   [
@@ -10341,11 +10345,11 @@
   ],
   [
    "2026-12-24",
-   4
+   7
   ],
   [
    "2026-12-25",
-   0
+   2
   ],
   [
    "2026-12-26",
@@ -10373,6 +10377,64 @@
   ]
  ],
  "repos": [
+  {
+   "name": "scam-tracker-fe",
+   "description": null,
+   "url": "https://github.com/onicyborg/scam-tracker-fe",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-24T18:12:55Z",
+   "createdAt": "2026-12-10T15:20:05Z",
+   "archived": false,
+   "language": "TypeScript",
+   "languages": [
+    [
+     "TypeScript",
+     490341,
+     "#3178c6"
+    ],
+    [
+     "CSS",
+     66538,
+     "#663399"
+    ],
+    [
+     "JavaScript",
+     1746,
+     "#f1e05a"
+    ],
+    [
+     "Dockerfile",
+     788,
+     "#384d54"
+    ],
+    [
+     "HTML",
+     53,
+     "#e34c26"
+    ]
+   ]
+  },
+  {
+   "name": "onicyborg",
+   "description": null,
+   "url": "https://github.com/onicyborg/onicyborg",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-24T05:48:42Z",
+   "createdAt": "2025-01-30T03:08:30Z",
+   "archived": false,
+   "language": "JavaScript",
+   "languages": [
+    [
+     "JavaScript",
+     58265,
+     "#f1e05a"
+    ]
+   ]
+  },
   {
    "name": "scam-tracker-be",
    "description": null,
@@ -10496,59 +10558,6 @@
      "JavaScript",
      1408,
      "#f1e05a"
-    ]
-   ]
-  },
-  {
-   "name": "onicyborg",
-   "description": null,
-   "url": "https://github.com/onicyborg/onicyborg",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-23T05:45:41Z",
-   "createdAt": "2025-01-30T03:08:30Z",
-   "archived": false,
-   "language": "JavaScript",
-   "languages": [
-    [
-     "JavaScript",
-     58265,
-     "#f1e05a"
-    ]
-   ]
-  },
-  {
-   "name": "scam-tracker-fe",
-   "description": null,
-   "url": "https://github.com/onicyborg/scam-tracker-fe",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-21T15:38:33Z",
-   "createdAt": "2026-12-10T15:20:05Z",
-   "archived": false,
-   "language": "TypeScript",
-   "languages": [
-    [
-     "TypeScript",
-     464475,
-     "#3178c6"
-    ],
-    [
-     "CSS",
-     56356,
-     "#663399"
-    ],
-    [
-     "JavaScript",
-     895,
-     "#f1e05a"
-    ],
-    [
-     "Dockerfile",
-     788,
-     "#384d54"
     ]
    ]
   },
