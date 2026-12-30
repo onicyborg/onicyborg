@@ -1,16 +1,16 @@
 {
- "fetchedAt": "2026-12-29T04:38:21.839Z",
+ "fetchedAt": "2026-12-30T03:30:07.780Z",
  "login": "onicyborg",
  "createdAt": "2021-03-24T03:27:21Z",
  "followers": 3,
- "pullRequests": 103,
- "mergedPullRequests": 102,
+ "pullRequests": 110,
+ "mergedPullRequests": 109,
  "issues": 0,
- "publicRepos": 73,
+ "publicRepos": 75,
  "lastYear": {
-  "total": 620,
-  "commits": 479,
-  "pullRequests": 102,
+  "total": 671,
+  "commits": 521,
+  "pullRequests": 109,
   "reviews": 0,
   "issues": 0,
   "weeks": [
@@ -1585,7 +1585,11 @@
     ],
     [
      "2026-12-29",
-     0
+     49
+    ],
+    [
+     "2026-12-30",
+     2
     ]
    ]
   ]
@@ -1596,7 +1600,7 @@
   "2023": 4,
   "2024": 186,
   "2025": 168,
-  "2026": 620
+  "2026": 671
  },
  "days": [
   [
@@ -10353,11 +10357,11 @@
   ],
   [
    "2026-12-29",
-   0
+   49
   ],
   [
    "2026-12-30",
-   0
+   2
   ],
   [
    "2026-12-31",
@@ -10366,20 +10370,69 @@
  ],
  "repos": [
   {
-   "name": "onicyborg",
+   "name": "cpns-tryout-fe",
    "description": null,
-   "url": "https://github.com/onicyborg/onicyborg",
+   "url": "https://github.com/onicyborg/cpns-tryout-fe",
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-12-28T05:54:23Z",
-   "createdAt": "2025-01-30T03:08:30Z",
+   "pushedAt": "2026-12-29T16:34:50Z",
+   "createdAt": "2026-12-29T12:34:59Z",
    "archived": false,
-   "language": "JavaScript",
+   "language": "TypeScript",
    "languages": [
     [
+     "TypeScript",
+     271722,
+     "#3178c6"
+    ],
+    [
+     "CSS",
+     9132,
+     "#663399"
+    ],
+    [
+     "Dockerfile",
+     581,
+     "#384d54"
+    ],
+    [
      "JavaScript",
-     58265,
+     303,
+     "#f1e05a"
+    ]
+   ]
+  },
+  {
+   "name": "cpns-tryout-be",
+   "description": null,
+   "url": "https://github.com/onicyborg/cpns-tryout-be",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T15:26:01Z",
+   "createdAt": "2026-12-29T12:34:18Z",
+   "archived": false,
+   "language": "TypeScript",
+   "languages": [
+    [
+     "TypeScript",
+     161624,
+     "#3178c6"
+    ],
+    [
+     "Shell",
+     4481,
+     "#89e051"
+    ],
+    [
+     "Dockerfile",
+     783,
+     "#384d54"
+    ],
+    [
+     "JavaScript",
+     262,
      "#f1e05a"
     ]
    ]
@@ -10391,14 +10444,14 @@
    "homepage": null,
    "stars": 0,
    "forks": 0,
-   "pushedAt": "2026-12-25T12:25:51Z",
+   "pushedAt": "2026-12-29T14:53:41Z",
    "createdAt": "2026-12-10T15:20:05Z",
    "archived": false,
    "language": "TypeScript",
    "languages": [
     [
      "TypeScript",
-     490341,
+     497399,
      "#3178c6"
     ],
     [
@@ -10408,7 +10461,7 @@
     ],
     [
      "JavaScript",
-     1746,
+     2549,
      "#f1e05a"
     ],
     [
@@ -10420,6 +10473,25 @@
      "HTML",
      53,
      "#e34c26"
+    ]
+   ]
+  },
+  {
+   "name": "onicyborg",
+   "description": null,
+   "url": "https://github.com/onicyborg/onicyborg",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-29T06:53:15Z",
+   "createdAt": "2025-01-30T03:08:30Z",
+   "archived": false,
+   "language": "JavaScript",
+   "languages": [
+    [
+     "JavaScript",
+     58265,
+     "#f1e05a"
     ]
    ]
   },
