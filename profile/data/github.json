@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T03:30:07.780Z",
+ "fetchedAt": "2026-12-31T03:41:14.604Z",
  "login": "onicyborg",
  "createdAt": "2021-03-24T03:27:21Z",
  "followers": 3,
@@ -8,8 +8,8 @@
  "issues": 0,
  "publicRepos": 75,
  "lastYear": {
-  "total": 671,
-  "commits": 521,
+  "total": 673,
+  "commits": 523,
   "pullRequests": 109,
   "reviews": 0,
   "issues": 0,
@@ -1589,7 +1589,11 @@
     ],
     [
      "2026-12-30",
-     2
+     4
+    ],
+    [
+     "2026-12-31",
+     0
     ]
    ]
   ]
@@ -1600,7 +1604,7 @@
   "2023": 4,
   "2024": 186,
   "2025": 168,
-  "2026": 671
+  "2026": 673
  },
  "days": [
   [
@@ -10361,7 +10365,7 @@
   ],
   [
    "2026-12-30",
-   2
+   4
   ],
   [
    "2026-12-31",
@@ -10369,6 +10373,93 @@
   ]
  ],
  "repos": [
+  {
+   "name": "scam-tracker-fe",
+   "description": null,
+   "url": "https://github.com/onicyborg/scam-tracker-fe",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-30T12:19:34Z",
+   "createdAt": "2026-12-10T15:20:05Z",
+   "archived": false,
+   "language": "TypeScript",
+   "languages": [
+    [
+     "TypeScript",
+     497399,
+     "#3178c6"
+    ],
+    [
+     "CSS",
+     66905,
+     "#663399"
+    ],
+    [
+     "JavaScript",
+     2549,
+     "#f1e05a"
+    ],
+    [
+     "Dockerfile",
+     788,
+     "#384d54"
+    ],
+    [
+     "HTML",
+     53,
+     "#e34c26"
+    ]
+   ]
+  },
+  {
+   "name": "geats-portfolio",
+   "description": null,
+   "url": "https://github.com/onicyborg/geats-portfolio",
+   "homepage": "https://geats-portfolio.vercel.app",
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-30T08:33:30Z",
+   "createdAt": "2026-05-07T02:50:25Z",
+   "archived": false,
+   "language": "JavaScript",
+   "languages": [
+    [
+     "JavaScript",
+     77980,
+     "#f1e05a"
+    ],
+    [
+     "CSS",
+     40787,
+     "#663399"
+    ],
+    [
+     "HTML",
+     34892,
+     "#e34c26"
+    ]
+   ]
+  },
+  {
+   "name": "onicyborg",
+   "description": null,
+   "url": "https://github.com/onicyborg/onicyborg",
+   "homepage": null,
+   "stars": 0,
+   "forks": 0,
+   "pushedAt": "2026-12-30T05:56:42Z",
+   "createdAt": "2025-01-30T03:08:30Z",
+   "archived": false,
+   "language": "JavaScript",
+   "languages": [
+    [
+     "JavaScript",
+     58265,
+     "#f1e05a"
+    ]
+   ]
+  },
   {
    "name": "cpns-tryout-fe",
    "description": null,
@@ -10433,64 +10524,6 @@
     [
      "JavaScript",
      262,
-     "#f1e05a"
-    ]
-   ]
-  },
-  {
-   "name": "scam-tracker-fe",
-   "description": null,
-   "url": "https://github.com/onicyborg/scam-tracker-fe",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-29T14:53:41Z",
-   "createdAt": "2026-12-10T15:20:05Z",
-   "archived": false,
-   "language": "TypeScript",
-   "languages": [
-    [
-     "TypeScript",
-     497399,
-     "#3178c6"
-    ],
-    [
-     "CSS",
-     66538,
-     "#663399"
-    ],
-    [
-     "JavaScript",
-     2549,
-     "#f1e05a"
-    ],
-    [
-     "Dockerfile",
-     788,
-     "#384d54"
-    ],
-    [
-     "HTML",
-     53,
-     "#e34c26"
-    ]
-   ]
-  },
-  {
-   "name": "onicyborg",
-   "description": null,
-   "url": "https://github.com/onicyborg/onicyborg",
-   "homepage": null,
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-29T06:53:15Z",
-   "createdAt": "2025-01-30T03:08:30Z",
-   "archived": false,
-   "language": "JavaScript",
-   "languages": [
-    [
-     "JavaScript",
-     58265,
      "#f1e05a"
     ]
    ]
@@ -10618,35 +10651,6 @@
      "JavaScript",
      1408,
      "#f1e05a"
-    ]
-   ]
-  },
-  {
-   "name": "geats-portfolio",
-   "description": null,
-   "url": "https://github.com/onicyborg/geats-portfolio",
-   "homepage": "https://geats-portfolio.vercel.app",
-   "stars": 0,
-   "forks": 0,
-   "pushedAt": "2026-12-18T08:42:40Z",
-   "createdAt": "2026-05-07T02:50:25Z",
-   "archived": false,
-   "language": "JavaScript",
-   "languages": [
-    [
-     "JavaScript",
-     82352,
-     "#f1e05a"
-    ],
-    [
-     "CSS",
-     42503,
-     "#663399"
-    ],
-    [
-     "HTML",
-     34903,
-     "#e34c26"
     ]
    ]
   },
